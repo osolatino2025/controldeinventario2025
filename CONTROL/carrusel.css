@@ -1,0 +1,70 @@
+body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Banner de bienvenida */
+.banner-bienvenida {
+  background-color: #000;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.banner-bienvenida h2,
+.banner-bienvenida p {
+  margin: 10px 0;
+}
+
+/* Carrusel */
+#carouselDashboard {
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+#carouselDashboard .carousel-inner {
+  overflow: hidden;
+}
+
+#carouselDashboard .carousel-inner img {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: contain;
+  border-radius: 20px; /* Bordes curvos */
+}
+
+#carouselDashboard .carousel-caption {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border-radius: 5px;
+}
+
+#carouselDashboard .carousel-caption h5,
+#carouselDashboard .carousel-caption p {
+  color: #fff;
+  text-shadow: 1px 1px 2px #000;
+}
+
+/* Footer */
+footer.footer {
+  background-color: #212529;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+/* Línea roja encima del carrusel */
+.linea-roja {
+  width: 50vw;          /* 50% del ancho de la pantalla */
+  height: 20px;          /* grosor */
+  background-color: red;
+  margin-left: 0;        /* alineada a la izquierda */
+
+}
